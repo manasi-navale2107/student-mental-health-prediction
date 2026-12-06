@@ -113,14 +113,5 @@ http://127.0.0.1:8000/docs
 
 Random Forest Regressor achieved an R² score of 0.8776 on the test dataset. This indicates that the model explains approximately 87.76% of the variance in the test target values.
 
-## Disclaimer
 
-This application is intended for educational and informational purposes only. It is not a clinical diagnostic tool.
 
-## Author
-
-Add your name and GitHub profile here.
-
-## License
-
-Add an appropriate license after confirming the original project's licensing terms.

@@ -537,3 +537,11 @@ input:invalid:not(:placeholder-shown):not(:focus) {
 @media (prefers-reduced-motion: reduce) {
   * { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
 }
+
+/* =========================================================
+   FIX: Hide inactive UI states
+   ========================================================= */
+
+[hidden] {
+    display: none !important;
+}
